@@ -1,1 +1,0 @@
-window.__MV_QUOTES__={"ts":1796693281,"session":"overnight","q":{"TSLA":[366.55,-0.426,368.12,1796693279,"overnight"]}};
