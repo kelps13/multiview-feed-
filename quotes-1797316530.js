@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1797316532,"session":"overnight","q":{"ETH-USD":[1371.5601,0.21,1368.68,1797316531,"overnight"],"NVDA":[124.23,0.493,123.62,1797316530,"overnight"]}};
