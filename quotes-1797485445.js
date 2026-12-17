@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1797485447,"session":"overnight","q":{"LITE":[646.98,2.624,630.44,1797485446,"overnight"],"SNDK":[94.04,2.206,92.01,1797485446,"overnight"]}};
