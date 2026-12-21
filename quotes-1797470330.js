@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1797470331,"session":"overnight","q":{"SOXX":[137.19,0.256,136.84,1797470331,"overnight"]}};

@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1797654448,"session":"overnight","q":{"BTC-USD":[46937.1914,-0.009,46941.29,1797654447,"overnight"],"ETH-USD":[1556.21,0.086,1554.87,1797654447,"overnight"]}};
