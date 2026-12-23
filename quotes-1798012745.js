@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1798012749,"session":"overnight","q":{"SNDK":[87.04,0.811,86.34,1798012748,"overnight"],"BTC-USD":[47393.6016,0.096,47348.23,1798012748,"overnight"],"ETH-USD":[1526.72,0.066,1525.71,1798012743,"overnight"]}};
