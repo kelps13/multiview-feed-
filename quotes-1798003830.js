@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1798003833,"session":"overnight","q":{"NVDA":[133.26,-1.238,134.93,1798003832,"overnight"]}};
