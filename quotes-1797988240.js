@@ -1,1 +1,0 @@
-window.__MV_QUOTES__={"ts":1797988241,"session":"overnight","q":{"LITE":[632.26,-0.096,632.87,1797988238,"overnight"]}};
