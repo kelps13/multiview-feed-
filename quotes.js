@@ -1,1 +1,1 @@
-window.__MV_QUOTES__={"ts":1798003833,"session":"overnight","q":{"NVDA":[133.26,-1.238,134.93,1798003832,"overnight"]}};
+window.__MV_QUOTES__={"ts":1798004727,"session":"overnight","q":{"ES=F":[7294.9,-0.543,7334.7,1798004725,"overnight"],"NQ=F":[27372.5,-1.257,27721.0,1798004725,"overnight"],"CL=F":[83.783,3.016,81.33,1798004725,"overnight"],"GC=F":[3591.65,-0.345,3604.1,1798004725,"overnight"]}};
