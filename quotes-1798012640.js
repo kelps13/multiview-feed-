@@ -1,0 +1,1 @@
+window.__MV_QUOTES__={"ts":1798012640,"session":"overnight","q":{"BTC-USD":[47352.6484,0.009,47348.36,1798012637,"overnight"],"NVDA":[135.65,0.534,134.93,1798012637,"overnight"]}};
